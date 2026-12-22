@@ -2,6 +2,11 @@
 
 **১০০% ফ্রি, অফলাইন, ওপেন-সোর্স এবং কোনো API Key ছাড়া** নামাজের সময়সূচি ও পড়ার রুটিনের এলার্ম অ্যাপ (Flutter Android)।
 
+## সরাসরি APK ডাউনলোড (মোবাইল থেকে এক ট্যাপে)
+
+- **আধুনিক Android ফোন (64-bit / arm64, 30.5 MB):** [waqt-pora-arm64.apk ডাউনলোড করুন](https://github.com/HasanN018/waqt_pora/raw/apk/waqt-pora-arm64.apk)
+- **পুরোনো Android ফোন (32-bit / armeabi-v7a, 26.5 MB):** [waqt-pora-arm32.apk ডাউনলোড করুন](https://github.com/HasanN018/waqt_pora/raw/apk/waqt-pora-arm32.apk)
+
 ## মূল ফিচারসমূহ
 
 - **জিরো-API অফলাইন ছবি স্ক্যান (Tesseract OCR):**
